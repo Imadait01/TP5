@@ -60,3 +60,7 @@ mvn clean package
 mvn spring-boot:run
 
 Auteur : Imad Ait Belmouden
+
+<img width="1803" height="958" alt="Screenshot 2025-10-25 182851" src="https://github.com/user-attachments/assets/3c04faef-ee15-4c8d-96ae-784d78f0dff2" />
+<img width="849" height="589" alt="index" src="https://github.com/user-attachments/assets/38fbebe9-07e4-42ba-bb0a-235c4e75b1ff" />
+
